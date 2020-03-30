@@ -60,7 +60,26 @@ Here are some pre-recorded lectures about different topics.
 </tr>
 </table>
 
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Naïve Bayes algorithm</h2>
 
+<table>
+<tr>
+<td width=140>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/Naive Bayes algorithm.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://www.youtube.com/watch?v=ipJAtpYxlrY" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<em>Programming Collective Intelligence</em>, <a href="../blob/master/lectures/ProgrammingCollectiveIntelligence.pdf" target="_blank">chapter 6</a><br>
+<a href="https://machinelearningmastery.com/naive-bayes-for-machine-learning/" target="_blank">Naive Bayes for Machine Learning</a><br>
+<li><a href="https://machinelearningmastery.com/naive-bayes-classifier-scratch-python/" target="_blank">Naive Bayes Classifier From Scratch in Python
+</td>
+</tr>
+</table>
 
 
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="Search-Engines">Search Engines</a><br>
