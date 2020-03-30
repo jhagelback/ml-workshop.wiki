@@ -1,7 +1,7 @@
 <h2>Description</h2>
 <ul>
 <li>In this task you shall classify images of hand-written digits</li>
-<li>For this task you shall use a standardized dataset called <em>MNIST</em> (see info <a href="https://en.wikipedia.org/wiki/MNIST_database" target="_blank2>here</a>), with 60000 training images and 10000 test images</li>
+<li>You shall use a standardized dataset called <em>MNIST</em> (see info <a href="https://en.wikipedia.org/wiki/MNIST_database" target="_blank2>here</a>), with 60000 training images and 10000 test images</li>
 <li>It is recommended that you use Python and the Keras API for this task</li>
 <li>It is recommended that you watch the Deep Learning <a href="Lectures">lecture</a> before you start</li>
 </ul>
