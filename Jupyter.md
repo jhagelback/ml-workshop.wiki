@@ -5,7 +5,7 @@ When working on machine learning projects, <a href="https://jupyter.org/" target
 You can either install Jupyter (with Python, Scikit-learn, Tensorflow etc.) on your laptop, or you can install Docker and use a Jupyter Docker image (see the <a href="Docker">Docker</a> page). Docker images are available for Python, Java or R.
 
 <h2>Code example</h2>
-In the code folder you can find an example notebook for Iris classification (see <a href="../blob/master/code/Iris.ipynb">here</a>).
+In the code folder you can find an example notebook for <em>iris flower</em> classification (see <a href="../blob/master/code/Iris.ipynb">here</a>).
 
 <h2>Screenshot</h2>
 <img src="../blob/master/Test cases/Jupyter.png?raw=true">
