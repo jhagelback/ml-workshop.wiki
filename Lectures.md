@@ -120,7 +120,7 @@ Here are some pre-recorded lectures about different topics.
 </tr>
 </table>
 
-<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Numerical Regression</h2>
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Numerical Regression (Nearest Neighbor algorithm)</h2>
 
 <table>
 <tr>
