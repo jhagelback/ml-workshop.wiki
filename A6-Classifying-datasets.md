@@ -4,9 +4,10 @@
 <li>The datasets can be downloaded at the <a href="Datasets">Datasets</a> page</li>
 <li>It is recommended that you watch the Decision Support, Kernel Methods and SVMs and Neural Network <a href="Lectures">lectures</a> before you start</li>
 </ul>
-<br>&nbsp;
+<br>
 
-You can read about classification in Scikit-learn <a href="https://machinelearningmastery.com/machine-learning-in-python-step-by-step/" target="_blank">here</a> and <a href="https://scikit-learn.org/stable/tutorial/basic/tutorial.html" target="_blank">here</a>.
+You can read about classification in Scikit-learn <a href="https://machinelearningmastery.com/machine-learning-in-python-step-by-step/" target="_blank">here</a> and <a href="https://scikit-learn.org/stable/tutorial/basic/tutorial.html" target="_blank">here</a>. 
+<a href="https://scikit-learn.org/0.15/auto_examples/tree/plot_iris.html" target="_blank">Here</a> are code examples for plotting decision borders in Scikit-learn.
 
 <h2>Objectives</h2>
 <table>
