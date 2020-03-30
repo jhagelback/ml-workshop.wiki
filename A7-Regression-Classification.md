@@ -6,7 +6,7 @@
 </ul>
 <br>
 
-You can read about regression classification in Scikit-learn <a href="https://www.geeksforgeeks.org/python-linear-regression-using-sklearn/" target="_blank">here.
+You can read about regression classification in Scikit-learn <a href="https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsRegressor.html" target="_blank">here.
 
 <h2>Objectives</h2>
 <table>
