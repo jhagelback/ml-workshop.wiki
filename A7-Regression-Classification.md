@@ -28,7 +28,7 @@ You can read about regression classification in Scikit-learn <a href="https://ww
 <li>Train a k-Nearest Neighbor classifier on the remaining 18 examples in the dataset</li>
 <li>Predict the benchmark value for the training example you removed</li>
 <li>Calculate the absolute difference in the predicted and actual benchmark value</li>
-<li>Calculate the average absolute different over all 19 iterations</li>
+<li>Calculate the average absolute difference over all 19 iterations</li>
 </li>Experiment with different values for k. Which gives the lowest average difference?</li>
 <li>Experiment with removing one attribute at a time. Is the result improved if you remove some attribute?</li>
 </ul>
