@@ -6,6 +6,9 @@
 <li>When you are done with the programming tasks, the next step is to define and work on a project. In the project it is recommended that you work on some data from the organisation (it is okay to use other datasets as well). Discuss your project idea with @johan.hagelback on Slack before you start.</li>
 </ul>
 
+<h2>Development Environment</h2>
+For machine learning project I usually recommend using Jupyter Notebooks, see the <a href="Jupyter">Jupyter</a> page for more information.
+
 <h2>Programming Tasks</h2>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A01---Recommendation-System">A01 - Recommendation System from scratch</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A02---Clustering">A02 - Clustering from scratch</a><br>
@@ -19,6 +22,5 @@
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A10-Face-recognition">A10 - Build a face recognition system</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A11-Object-recognition">A11 - Build an object recognition system</a><br>
 
-<h2>Resources</h2>
-<img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/data_table.png">&nbsp;<a href="Datasets">Datasets</a><br>
-<img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/data_table.png">&nbsp;<a href="Docker">Jupyter development environment using Docker</a><br>
+<h2>Datasets</h2>
+<img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/data_table.png">&nbsp;<a href="Datasets">Datasets page</a><br>
