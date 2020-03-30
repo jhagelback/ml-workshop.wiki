@@ -176,3 +176,25 @@ Here are some pre-recorded lectures about different topics.
 </td>
 </tr>
 </table>
+
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Neural Networks</h2>
+
+<table>
+<tr>
+<td width=140>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/Neural Networks.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://www.youtube.com/watch?v=wCa4IMFwGQs" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<a href="http://cs231n.github.io/linear-classify/" target="_blank">Linear classification</a><br>
+<a href="http://cs231n.github.io/optimization-1/" target="_blank">Gradient Descent</a><br>
+<a href="http://cs231n.github.io/optimization-2/" target="_blank">Backpropagation</a><br>
+<a href="http://cs231n.github.io/neural-networks-1/" target="_blank">NN Architecture</a>
+</td>
+</tr>
+</table>
