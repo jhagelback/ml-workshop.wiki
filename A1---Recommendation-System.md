@@ -2,6 +2,7 @@
 <ul>
 <li>In this task you shall implement a recommendation system for the movies data set</li>
 <li>You can use any programming language you like</li>
+<li>It is recommended that you watch the Recommendation Systems <a href="Lectures">lecture</a> before you start</li>
 </ul>
 <br>&nbsp;
 <h2>Objectives</h2>
