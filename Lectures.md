@@ -24,8 +24,8 @@ Here are some pre-recorded lectures about different topics.
 
 <table>
 <tr>
-<td>Lecture slides:</td>
-<td>Available <a href="../blob/master/lectures/Clustering.pdf">here</a></td>
+<td width=120>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/Clustering.pdf">here</a></td>
 </tr>
 <tr>
 <td>Recording:</td>
