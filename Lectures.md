@@ -1,6 +1,6 @@
 Here are some pre-recorded lectures about different topics.
 
-<h3>Recommendation Systems</network h3>
+<h2>Recommendation Systems</h2>
 <b>Lecture slides</b>
 
 Available for download <a href="../blob/master/lectures/Recommendation Systems.pdf">here</a>.
