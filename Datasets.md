@@ -24,5 +24,15 @@ Here you can download the datasets used in the programming tasks.
 
 <tr><td>Banknote</td><td>CSV</td><td>Banknote authentication dataset to be used for A4</td><td><a href="../blob/master/datasets/banknote.zip?raw=true" target="_blank">Download</a></td></tr>
 
+<tr><td>GPU benchmark</td><td>ARFF and CSV</td><td>Dataset with benchmarks for different Nvidia GPU cards</td><td><a href="../blob/master/datasets/GPUbenchmark.zip?raw=true">Download</a></td></tr>
+
+<tr><td>Diabetes</td><td>ARFF and CSV</td><td>The standard Diabetes dataset used in many examples</td><td><a href="../blob/master/datasets/diabetes.zip?raw=true">Download</a></td></tr>
+
+<tr><td>Spiral</td><td>ARFF and CSV</td><td>A two-dimensional dataset with three spiral arms</td><td><a href="../blob/master/datasets/spiral.zip?raw=true">Download</a></td></tr>
+
+<tr><td>Flame</td><td>CSV</td><td>A two-dimensional dataset with two categories</td><td><a href="../blob/master/datasets/flame.zip?raw=true">Download</a></td></tr>
+
+<tr><td>Circle</td><td>CSV</td><td>A two-dimensional dataset with one category in a circle in the middle, and the other in around the middle circle</td><td><a href="../blob/master/datasets/circle.zip?raw=true">Download</a></td></tr>
+
 </tbody>
 </table>
