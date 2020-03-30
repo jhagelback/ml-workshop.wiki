@@ -2,41 +2,31 @@
 <ul>
 <li>In assignment 4 you shall implement the Naïve Bayes machine learning algorithm and use it on some datasets</li>
 <li>It can be implemented in any programming language you like</li>
-<li>You can work alone or in group of two students</li>
-<li>You shall present your application and code at an oral examination</li>
-<li>Note that you are not required to build a REST web service for this assignment</li>
 </ul>
 <br>&nbsp;
-<h2>Requirements</h2>
+<h2>Objectives</h2>
 <table>
 <thead>
 <tr>
-<th>Grade</th>
-<th>Requirements</th>
+<th>Subtask</th>
+<th>Objectives</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>E</td>
+<td><b>1</b></td>
 <td>
 <ul>
 	<li>Implement the Naïve Bayes algorithm, using the code structure below (you are allowed to add more classes and methods if needed)
 </li>
+<li>Implement code for generating confusion matrices, using the code structure below</li>
 <li>Train the model on the <em>Iris</em> and <em>Banknote authentication</em> datasets (see <a href="Datasets">Datasets</a> page)</li>
 <li>Calculate classification accuracies for both datasets (use all data for both training and testing)</li>
 </ul>
 </td>
 </tr>
 <tr>
-<td>C-D</td>
-<td>
-<ul>
-	<li>Implement code for generating confusion matrices, using the code structure below</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td>A-B</td>
+<td><b>2</b></td>
 <td>
 <ul>
 <li>Implement code for n-fold cross-validation, using the code structure below</li>
