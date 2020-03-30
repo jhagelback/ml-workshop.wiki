@@ -24,7 +24,7 @@ Classification is a supervised learning problem where the output is a finite num
 <ul>
 	<li>Classify the datasets <em>Iris</em>, <em>Diabetes</em> and <em>Spiral</em> using different algorithms</li>
 	<li>Try the Decision Trees, Random Forest and Neural Network algorithms</li>
-<li>Evaluate accuracy using cross-validation</li>
+<li>Evaluate accuracy using 5-fold cross-validation</li>
 <li>Show classification accuracy and confusion matrix</li>
 </li>
 </ul>
