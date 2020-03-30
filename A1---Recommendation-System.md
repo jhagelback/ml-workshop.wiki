@@ -8,8 +8,8 @@
 <table>
 <thead>
 <tr>
-<th>Grade</th>
-<th>Requirements</th>
+<th>Subtasks</th>
+<th>Objectives</th>
 </tr>
 </thead>
 <tbody>
