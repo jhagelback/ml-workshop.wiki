@@ -3,13 +3,6 @@ Here are some pre-recorded lectures about different topics.
 <h2>Recommendation Systems</h2>
 
 <table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
 <tr>
 <td>Lecture slides:</td>
 <td>Available <a href="../blob/master/lectures/Recommendation Systems.pdf">here</a></td>
