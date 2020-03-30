@@ -4,7 +4,7 @@
 <li>For each task there is a pre-recorded lecture that it is recommended to watch, plus some optional reading if you want to learn even more.</li>
 <li>The size of different tasks can vary quite a lot. The <em>... from scratch</em> is typically larger.</li>
 <li>When you are done with a task, notify @johan.hagelback on Slack to book a short online meeting where you show what you have done.</li>
-<li>When you are done with the programming tasks, the next step is to define and work on a project. In the project it is recommended that you work on some data from the organisation (it is okay to use other datasets as well). Discuss your project idea with @johan.hagelback on Slack before you start.</li>
+<li>When you are done with the programming tasks, the next step is to define and work on a project. In the project it is recommended that you work on some data from the organisation (it is okay to use other datasets as well). Discuss your project idea with @johan.hagelback on Slack before you start. You can work alone or in small groups.</li>
 </ul>
 
 <h2>Development Environment</h2>
