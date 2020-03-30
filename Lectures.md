@@ -1,6 +1,6 @@
 Here are some pre-recorded lectures about different topics.
 
-<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;Recommendation Systems</h2>
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Recommendation Systems</h2>
 
 <table>
 <tr>
