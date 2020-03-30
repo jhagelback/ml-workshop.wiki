@@ -9,7 +9,7 @@
 For text classification the bag-of-words approach where you convert an article to word counts are typically used. An improvement is TF-IDF (Term Frequency-Inverse Document Frequency) which is used to convert from word counts to word frequencies. TF-IDF is especially useful if the size of the articles varies a lot. Suitable algorithms for text classification are Multinomial Naïve Bayes (MultinomialNB) and Support Vector Machines with linear kernels (LinearSVC).
 <br>&nbsp;
 
-You can read about text classification in Scikit-learn <a href="https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html" target="_blank">here</a>.
+You can read about text classification in Scikit-learn <a href="https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html" target="_blank">here</a> and <a href="https://realpython.com/python-keras-text-classification/" target="_blank">here</a>.
 
 <h2>Objectives</h2>
 <table>
