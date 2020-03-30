@@ -1,6 +1,6 @@
 <h2>Description</h2>
 <ul>
-<li>In assignment 4 you shall implement the Naïve Bayes machine learning algorithm and use it on some datasets</li>
+<li>In this task you shall implement the Naïve Bayes machine learning algorithm and use it on some datasets</li>
 <li>It can be implemented in any programming language you like</li>
 <li>It is recommended that you watch the Naïve Bayes algorithm <a href="Lectures">lecture</a> before you start</li>
 </ul>
