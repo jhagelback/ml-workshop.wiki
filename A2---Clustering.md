@@ -1,43 +1,32 @@
 <h2>Description</h2>
 <ul>
-<li>In assignment 2 you shall implement clustering on the blogs dataset containing 99 blogs</li>
+<li>In this task you shall implement clustering on the blogs dataset containing 99 blogs</li>
 <li>You can use any programming language you like</li>
-<li>You can work alone or in group of two students</li>
-<li>You shall present your application and code at an oral examination</li>
 </ul>
 <br>&nbsp;
-<h2>Requirements</h2>
+<h2>Objectives</h2>
 <table>
 <thead>
 <tr>
-<th>Grade</th>
-<th>Requirements</th>
+<th>Subtask</th>
+<th>Objectives</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>E</td>
+<td><b>1</b></td>
 <td>
 <ul>
 	<li>Implement K-means Clustering with Pearson similarity</li>
         <li>Run the algorithm on the <em>blog data</em> dataset (see <a href="Datasets">Datasets</a> page) with 5 clusters</li>
-<li>The iteration shall stop after a specified number of iterations</li>
+<li>The iteration shall stop after a specified number of iterations, or when no new assignments are made between two iterations</li>
         <li>Present the result as a list of clusters and their assignments</li>
 <li>Implement the system using a REST web service where:<br>&nbsp;1) client sends a request to a server<br>&nbsp;2) the server responds with <em>json</em> data<br>&nbsp;3) the <em>json</em> data is decoded and presented in a client GUI</li>
 </ul>
 </td>
 </tr>
 <tr>
-<td>C-D</td>
-<td>
-<ul>
-	<li>Instead of stopping after a specified number of iterations, you shall implement functionality for stopping when no new assignments are made</li>
-<li>Each cluster must keep track of the previous assignment, and a check is made if the new cluster assignment matches the previous one</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td>A-B</td>
+<td><b>2</b></td>
 <td>
 <ul>
 	<li>Implement Hierarchical Clustering with Pearson similarity</li>
