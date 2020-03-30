@@ -119,3 +119,22 @@ Here are some pre-recorded lectures about different topics.
 </td>
 </tr>
 </table>
+
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Numerical Regression</h2>
+
+<table>
+<tr>
+<td width=140>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/Numerical Regression.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://www.youtube.com/watch?v=R8SFPnR288c" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<em>Mining of Massive Datasets</em>, <a href="http://infolab.stanford.edu/~ullman/mmds/ch12.pdf" target="_blank">chapter 12.4</a>
+</td>
+</tr>
+</table>
