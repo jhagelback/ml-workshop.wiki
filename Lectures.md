@@ -4,7 +4,7 @@ Here are some pre-recorded lectures about different topics.
 
 <table>
 <tr>
-<td width=150>Lecture slides:</td>
+<td width=140>Lecture slides:</td>
 <td width=500>Available <a href="../blob/master/lectures/Recommendation Systems.pdf">here</a></td>
 </tr>
 <tr>
