@@ -20,9 +20,28 @@ Here are some pre-recorded lectures about different topics.
 </tr>
 </table>
 
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Clustering</h2>
+
+<table>
+<tr>
+<td>Lecture slides:</td>
+<td>Available <a href="../blob/master/lectures/Clustering.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://youtu.be/oI5r2yVgTro" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<em>Programming Collective Intelligence</em>, <a href="../blob/master/lectures/ProgrammingCollectiveIntelligence.pdf" target="_blank">chapter 3</a><br>
+<em>Mining of Massive Datasets</em>, <a href="http://infolab.stanford.edu/~ullman/mmds/ch7.pdf" target="_blank">chapter 7</a>
+</td>
+</tr>
+</table>
 
 
-<img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="Recommendation-Systems">Recommendation Systems</a><br>
+
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="Clustering">Clustering</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="Search-Engines">Search Engines</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="What-is-Machine-Learning">What is Machine Learning?</a><br>
