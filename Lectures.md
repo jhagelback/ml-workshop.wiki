@@ -21,7 +21,7 @@ Here are some pre-recorded lectures about different topics.
 <tr>
 <td>Reading:</td>
 <td>
-<em>Programming Collective Intelligence</em>, <a href="../blob/master/lectures/ProgrammingCollectiveIntelligence.pdf?raw=true" target="_blank">chapter 2</a><br>
+<em>Programming Collective Intelligence</em>, <a href="../blob/master/lectures/ProgrammingCollectiveIntelligence.pdf" target="_blank">chapter 2</a><br>
 <em>Mining of Massive Datasets</em>, <a href="http://infolab.stanford.edu/~ullman/mmds/ch3.pdf" target="_blank">chapter 3</a> and <a href="http://infolab.stanford.edu/~ullman/mmds/ch9.pdf" target="_blank">chapter 9</a>
 </td>
 </tr>
