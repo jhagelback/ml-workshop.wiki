@@ -81,6 +81,26 @@ Here are some pre-recorded lectures about different topics.
 </tr>
 </table>
 
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Data and Learning</h2>
+
+<table>
+<tr>
+<td width=140>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/Data and learning.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://www.youtube.com/watch?v=NTLoDXwVYM8" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<em>Programming Collective Intelligence</em>, <a href="../blob/master/lectures/ProgrammingCollectiveIntelligence.pdf" target="_blank">chapter 1</a><br>
+<em>Mining of Massive Datasets</em>, <a href="http://infolab.stanford.edu/~ullman/mmds/ch1.pdf" target="_blank">chapter 1</a> and <a href="http://infolab.stanford.edu/~ullman/mmds/ch12.pdf" target="_blank">chapter 12.1</a>
+</td>
+</tr>
+</table>
+
 
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="Search-Engines">Search Engines</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="What-is-Machine-Learning">What is Machine Learning?</a><br>
