@@ -3,7 +3,7 @@
 <li>Select 1 to 3 programming tasks that you are interested in from the list below to work on.</li>
 <li>The size of different tasks can vary quite a lot. The <em>... from scratch</em> is typically larger.</li>
 <li>When you are done with a task, notify @johan.hagelback on Slack to book a short online meeting where you show what you have done.</li>
-<li>When you are done with the programming task, the next step is to define and work on a project. In the project it is recommended that you work on some data from the organisation (it is okay to use other data as well). Discuss your project idea with @johan.hagelback on Slack before you start.</li>
+<li>When you are done with the programming tasks, the next step is to define and work on a project. In the project it is recommended that you work on some data from the organisation (it is okay to use other data as well). Discuss your project idea with @johan.hagelback on Slack before you start.</li>
 </ul>
 
 <h2>Programming Tasks</h2>
