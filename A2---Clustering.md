@@ -2,6 +2,7 @@
 <ul>
 <li>In this task you shall implement clustering on the blogs dataset containing 99 blogs</li>
 <li>You can use any programming language you like</li>
+<li>It is recommended that you watch the Clustering <a href="Lectures">lecture</a> before you start</li>
 </ul>
 <br>&nbsp;
 <h2>Objectives</h2>
