@@ -6,7 +6,7 @@
 </ul>
 <br>
 
-You can read about classification in Scikit-learn <a href="https://machinelearningmastery.com/machine-learning-in-python-step-by-step/" target="_blank">here</a> and <a href="https://scikit-learn.org/stable/tutorial/basic/tutorial.html" target="_blank">here</a>. 
+Classification is a supervised learning problem where the output is a finite number of categories, for example animal species (cat, dog, bird or fish). You can read about classification in Scikit-learn <a href="https://machinelearningmastery.com/machine-learning-in-python-step-by-step/" target="_blank">here</a> and <a href="https://scikit-learn.org/stable/tutorial/basic/tutorial.html" target="_blank">here</a>. 
 <a href="https://scikit-learn.org/0.15/auto_examples/tree/plot_iris.html" target="_blank">Here</a> are code examples for plotting decision borders in Scikit-learn.
 
 <h2>Objectives</h2>
