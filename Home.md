@@ -7,7 +7,7 @@
 </ul>
 
 <h2>Development Environment</h2>
-For machine learning project I usually recommend using Jupyter Notebooks, see the <a href="Jupyter">Jupyter</a> page for more information.
+For machine learning projects I usually recommend using Jupyter Notebooks, see the <a href="Jupyter">Jupyter</a> page for more information and example notebooks.
 
 <h2>Programming Tasks</h2>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A01---Recommendation-System">A01 - Recommendation System from scratch</a><br>
