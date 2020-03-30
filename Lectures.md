@@ -76,7 +76,7 @@ Here are some pre-recorded lectures about different topics.
 <td>
 <em>Programming Collective Intelligence</em>, <a href="../blob/master/lectures/ProgrammingCollectiveIntelligence.pdf" target="_blank">chapter 6</a><br>
 <a href="https://machinelearningmastery.com/naive-bayes-for-machine-learning/" target="_blank">Naive Bayes for Machine Learning</a><br>
-<li><a href="https://machinelearningmastery.com/naive-bayes-classifier-scratch-python/" target="_blank">Naive Bayes Classifier From Scratch in Python
+<a href="https://machinelearningmastery.com/naive-bayes-classifier-scratch-python/" target="_blank">Naive Bayes Classifier From Scratch in Python
 </td>
 </tr>
 </table>
