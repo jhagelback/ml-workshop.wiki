@@ -16,7 +16,7 @@ For machine learning projects I usually recommend using Jupyter Notebooks, see t
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A03---Search-Engine">A03 - Search Engine from scratch</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A04---Naive-Bayes">A04 - Naïve Bayes algorithm from scratch</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A05-Text-Classification">A05 - Text classification on Wikipedia articles</a><br>
-<img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A06-Classification">A06 - Classification on different datasets</a><br>
+<img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A06-Classification">A06 - Basic classification on different datasets</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A07-Regression">A07 - Regression on GPU benchmark data</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A08-Classifying-handwritten-digits">A08 - Classifying hand-written digits</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A09-Classifying-Zalando-articles">A09 - Classifying Zalando articles</a><br>
