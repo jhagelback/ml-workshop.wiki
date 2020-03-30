@@ -1,12 +1,29 @@
 Here are some pre-recorded lectures about different topics.
 
 <h2>Recommendation Systems</h2>
-<b>Lecture slides</b>
 
-Available for download <a href="../blob/master/lectures/Recommendation Systems.pdf">here</a>.
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lecture slides:</td>
+<td>Available <a href="../blob/master/lectures/Recommendation Systems.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://youtu.be/Oksw_P219Tw" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td></td>
+</tr>
+</table>
 
-<b>Recording</b>
-Is available <a href="https://youtu.be/Oksw_P219Tw" target="_blank">here</a>.
 
 
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="Recommendation-Systems">Recommendation Systems</a><br>
