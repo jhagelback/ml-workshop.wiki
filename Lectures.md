@@ -24,7 +24,7 @@ Here are some pre-recorded lectures about different topics.
 
 <table>
 <tr>
-<td width=120>Lecture slides:</td>
+<td width=140>Lecture slides:</td>
 <td width=500>Available <a href="../blob/master/lectures/Clustering.pdf">here</a></td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@ Here are some pre-recorded lectures about different topics.
 
 <table>
 <tr>
-<td width=120>Lecture slides:</td>
+<td width=140>Lecture slides:</td>
 <td width=500>Available <a href="../blob/master/lectures/Search Engines.pdf">here</a></td>
 </tr>
 <tr>
