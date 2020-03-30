@@ -1,12 +1,12 @@
 <h2>Description</h2>
 <ul>
-<li>In this task you shall use regression classification on the <em>GPU benchmark</em> dataset</li>
+<li>In this task you shall use regression on the <em>GPU benchmark</em> dataset</li>
 <li>The dataset can be downloaded at the <a href="Datasets">Datasets</a> page</li>
 <li>It is recommended that you watch the Numerical Regression <a href="Lectures">lecture</a> before you start</li>
 </ul>
 <br>
 
-You can read about regression classification in Scikit-learn <a href="https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsRegressor.html" target="_blank">here.
+Regression is a supervised learning problem where the output is a continuous number, for example predicting the price on houses. You can read about regression in Scikit-learn <a href="https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsRegressor.html" target="_blank">here.
 
 <h2>Objectives</h2>
 <table>
@@ -25,7 +25,7 @@ You can read about regression classification in Scikit-learn <a href="https://sc
 
 <ul>
 <li>Iterate over all 19 training examples, and for each iteration remove one example from the dataset (remember to re-read the dataset each iteration otherwise all examples will be removed in iteration 19)</li>
-<li>Train a k-Nearest Neighbor classifier on the remaining 18 examples in the dataset</li>
+<li>Train a k-Nearest Neighbor regressor on the remaining 18 examples in the dataset</li>
 <li>Predict the benchmark value for the training example you removed</li>
 <li>Calculate the absolute difference in the predicted and actual benchmark value</li>
 <li>Calculate the average absolute difference over all 19 iterations</li>
