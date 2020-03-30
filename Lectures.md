@@ -157,3 +157,22 @@ Here are some pre-recorded lectures about different topics.
 </td>
 </tr>
 </table>
+
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Kernel Methods and SVMs</h2>
+
+<table>
+<tr>
+<td width=140>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/Kernel Methods and SVMs.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://www.youtube.com/watch?v=e3TzdioY2hI" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<em>Mining of Massive Datasets</em>, <a href="http://infolab.stanford.edu/~ullman/mmds/ch12.pdf" target="_blank">chapter 12.3</a>
+</td>
+</tr>
+</table>
