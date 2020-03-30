@@ -8,13 +8,13 @@
 <table>
 <thead>
 <tr>
-<th>Subtasks</th>
+<th>Subtask</th>
 <th>Objectives</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1.</td>
+<td><b>1</b></td>
 <td>
 <ul>
 	<li>Build a recommendation system that can find similar users and find recommendations for 
@@ -27,7 +27,7 @@ a user, using the <em>movies large</em> dataset (see <a href="Datasets">Datasets
 </td>
 </tr>
 <tr>
-<td>2.</td>
+<td><b>2</b></td>
 <td>
 <ul>
 	<li>Implement functionality for pre-generating an Item-Based Collaborative Filtering table by 
