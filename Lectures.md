@@ -20,7 +20,10 @@ Here are some pre-recorded lectures about different topics.
 </tr>
 <tr>
 <td>Reading:</td>
-<td></td>
+<td>
+<a href="../blob/master/lectures/ProgrammingCollectiveIntelligence.pdf?raw=true" target="_blank">Programming Collective Intelligence, chapter 2</a><br>
+Mining of Massive Datasets, <a href="http://infolab.stanford.edu/~ullman/mmds/ch3.pdf" target="_blank">chapter 3</a> and <a href="http://infolab.stanford.edu/~ullman/mmds/ch9.pdf" target="_blank">chapter 9</a>
+</td>
 </tr>
 </table>
 
