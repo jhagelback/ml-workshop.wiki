@@ -7,7 +7,7 @@
 </ul>
 <br>
 
-You can read about the MNIST dataset <a href="https://en.wikipedia.org/wiki/MNIST_database" target="_blank2>here</a>. You can read about MNIST and Keras <a href="https://machinelearningmastery.com/handwritten-digit-recognition-using-convolutional-neural-networks-python-keras/" target="_blank">here.
+You can read about the MNIST dataset <a href="https://en.wikipedia.org/wiki/MNIST_database" target="_blank2">here</a>. You can read about MNIST and Keras <a href="https://machinelearningmastery.com/handwritten-digit-recognition-using-convolutional-neural-networks-python-keras/" target="_blank">here.
 
 <h2>Objectives</h2>
 <table>
