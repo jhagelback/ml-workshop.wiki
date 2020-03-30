@@ -1,0 +1,42 @@
+<h2>Description</h2>
+<ul>
+<li>In this task you shall classify the datasets <em>Iris</em>, <em>Diabetes</em> and <em>Spiral</em> using different machine learning algorithms</li>
+<li>The datasets can be downloaded at the <a href="Datasets">Datasets</a> page</li>
+<li>It is recommended that you watch the Decision Support, Kernel Methods and SVMs and Neural Network <a href="Lectures">lectures</a> before you start</li>
+</ul>
+<br>&nbsp;
+
+You can read about classification in Scikit-learn <a href="https://machinelearningmastery.com/machine-learning-in-python-step-by-step/" target="_blank">here</a> and <a href="https://scikit-learn.org/stable/tutorial/basic/tutorial.html" target="_blank">here</a>.
+
+<h2>Objectives</h2>
+<table>
+<thead>
+<tr>
+<th>Subtask</th>
+<th>Objectives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>1</b></td>
+<td>
+<ul>
+	<li>Classify the datasets <em>Iris</em>, <em>Diabetes</em> and <em>Spiral</em> using different algorithms</li>
+	<li>Try the Decision Trees, Random Forest and Neural Network algorithms</li>
+<li>Evaluate accuracy using cross-validation</li>
+<li>Show classification accuracy and confusion matrix</li>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><b>2</b></td>
+<td>
+<ul>
+	<li>Implement functionality for showing decision borders (can only be used on the <em>Spiral</em> dataset)</li>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
