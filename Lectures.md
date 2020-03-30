@@ -101,6 +101,24 @@ Here are some pre-recorded lectures about different topics.
 </tr>
 </table>
 
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> What is Machine Learning?</h2>
+
+<table>
+<tr>
+<td width=140>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/What is ML.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://www.youtube.com/watch?v=KwZixQyS2F0" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<a href="https://towardsdatascience.com/introduction-to-machine-learning-for-beginners-eed6024fdb08" target="_blank">Introduction to Machine Learning for Beginners</a>
+</td>
+</tr>
+</table>
 
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="Search-Engines">Search Engines</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png">&nbsp;<a href="What-is-Machine-Learning">What is Machine Learning?</a><br>
