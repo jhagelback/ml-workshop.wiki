@@ -1,3 +1,6 @@
+<h2>What to do?</h2>
+jj
+
 <h2>Programming Tasks</h2>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A01---Recommendation-System">A01 - Recommendation System from scratch</a><br>
 <img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/code_colored.png">&nbsp;<a href="A02---Clustering">A02 - Clustering from scratch</a><br>
