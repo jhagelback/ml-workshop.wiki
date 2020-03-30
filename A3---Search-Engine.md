@@ -2,6 +2,7 @@
 <ul>
 <li>In this task you shall implement a basic search engine for Wikipedia articles</li>
 <li>You can use any programming language you like</li>
+<li>It is recommended that you watch the Search Engines <a href="Lectures">lecture</a> before you start</li>
 </ul>
 <br>&nbsp;
 <h2>Objectives</h2>
