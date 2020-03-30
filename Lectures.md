@@ -218,3 +218,23 @@ Here are some pre-recorded lectures about different topics.
 </td>
 </tr>
 </table>
+
+<h2><img src="https://www.iconexperience.com/_img/v_collection_png/16x16/plain/lecture.png"> Ensemble Learning</h2>
+
+<table>
+<tr>
+<td width=140>Lecture slides:</td>
+<td width=500>Available <a href="../blob/master/lectures/Ensemble Learning.pdf">here</a></td>
+</tr>
+<tr>
+<td>Recording:</td>
+<td>Available on <a href="https://www.youtube.com/watch?v=XWRE70egVKY" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>Reading:</td>
+<td>
+<a href="https://www.analyticsvidhya.com/blog/2015/08/introduction-ensemble-learning/" target="_blank">Basics of Ensemble Learning Explained in Simple English</a><br>
+<a href="https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/" target="_blank">A Comprehensive Guide to Ensemble Learning</a>
+</td>
+</tr>
+</table>
