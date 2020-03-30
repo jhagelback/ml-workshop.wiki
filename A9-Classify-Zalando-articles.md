@@ -7,7 +7,7 @@
 </ul>
 <br>
 
-You can read about the Fashion MNIST dataset <a href="https://www.kaggle.com/zalando-research/fashionmnist" target="_blank2">here</a>. You can read about MNIST and Keras <a href="https://machinelearningmastery.com/how-to-develop-a-cnn-from-scratch-for-fashion-mnist-clothing-classification/" target="_blank">here.
+You can read about the Fashion MNIST dataset <a href="https://www.kaggle.com/zalando-research/fashionmnist" target="_blank2">here</a>. You can read about Fashion MNIST and Keras <a href="https://machinelearningmastery.com/how-to-develop-a-cnn-from-scratch-for-fashion-mnist-clothing-classification/" target="_blank">here.
 
 <h2>Objectives</h2>
 <table>
