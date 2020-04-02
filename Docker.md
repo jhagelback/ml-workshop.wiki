@@ -10,7 +10,9 @@ You can use Docker instead of installing all software on your laptop:
 </ol>
 
 <b>Note!</b> On Windows, it happens that you get
+
 <code>RuntimeError: Permissions assignment failed for secure file</code>
+
 To get around this you can set an environment variable (see how you do it <a href="https://www.architectryan.com/2018/08/31/how-to-change-environment-variables-on-windows-10/">here</a>):
 <code>JUPYTER_ALLOW_INSECURE_WRITES = true</code>
 
