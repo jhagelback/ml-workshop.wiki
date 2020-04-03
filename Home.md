@@ -1,6 +1,6 @@
 <h2>What to do?</h2>
 <ul>
-<li>Select 1 to 3 programming tasks that you are interested in from the list below to work on. You can work alone or in small groups.</li>
+<li>Select programming tasks that you are interested in from the list below to work on. You can work alone or in small groups.</li>
 <li>For each task there is a pre-recorded lecture that it is recommended to watch, plus some optional reading if you want to learn even more.</li>
 <li>The size of different tasks can vary quite a lot. The <em>... from scratch</em> is typically larger.</li>
 <li>When you are done with a task, notify @johan.hagelback on Slack to book a short online meeting where you show what you have done.</li>
