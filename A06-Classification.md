@@ -43,4 +43,4 @@ Classification is a supervised learning problem where the output is a finite num
 </table>
 
 <h2>Test cases</h2>
-You can verify your results with the results in <a href="http://aiguy.org/webml/experimenter.html" target="_blank">Web ML Experimenter</a>. The <em>Iris</em> dataset is built-in in Web ML (click the <em>Try Iris dataset</em> button), and other datasets can be uploaded from csv files. Note that the results can differ slightly due to randomness, but the accuracy you get should be almost similar to the accuracy in Web ML.
+You can verify your results with the results in <a href="http://aiguy.000webhostapp.com/webml/experimenter.html" target="_blank">Web ML Experimenter</a>. The <em>Iris</em> dataset is built-in in Web ML (click the <em>Try Iris dataset</em> button), and other datasets can be uploaded from csv files. Note that the results can differ slightly due to randomness, but the accuracy you get should be almost similar to the accuracy in Web ML.
